@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduFuturo</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="loader">
+  <div class="spinner"></div>
+</div>
+
+<header>
+
+  <div class="navbar">
+
+    <div class="logo">
+      <img src="himajen de logo.png" alt="Logo educativo">
+      <h1>EduFuturo</h1>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+
+    <nav>
+      <ul id="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+  </div>
+
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+  <div class="hero-content">
+
+    <h2>La educación del futuro comienza hoy</h2>
+
+    <p>
+      Portal educativo moderno, dinámico y profesional.
+    </p>
+
+    <a href="#cursos" class="btn">Explorar</a>
+
+  </div>
+
+</section>
+
+<section class="estadisticas">
+
+  <div class="stats-box">
+    <h3 id="contador1">0</h3>
+    <p>Estudiantes</p>
+  </div>
+
+  <div class="stats-box">
+    <h3 id="contador2">0</h3>
+    <p>Cursos</p>
+  </div>
+
+  <div class="stats-box">
+    <h3 id="contador3">0</h3>
+    <p>Profesores</p>
+  </div>
+
+</section>
+
+<section id="nosotros">
+
+  <h2 class="titulo">Sobre Nosotros</h2>
+
+  <div class="nosotros">
+
+    <img src="nosotros.jpg" alt="Estudiantes aprendiendo">
+
+    <div>
+
+      <p>
+        EduFuturo es una plataforma educativa moderna enfocada en el aprendizaje digital.
+        Nuestro objetivo es motivar a los estudiantes mediante herramientas interactivas,
+        contenido multimedia y diseño profesional.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="cursos">
+
+  <h2 class="titulo">Áreas Educativas</h2>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <img src="nina-enfocada-tratando-resolver-ecuacion-matematica_329181-14170.avif" alt="Matemáticas">
+
+      <h3>Matemáticas</h3>
+
+      <p>Aprende álgebra y geometría.</p>
+
+    </div>
+
+    <div class="card">
+
+      <img src="profe-saber-programar-scaled.jpg" alt="Tecnología">
+
+      <h3>Tecnología</h3>
+
+      <p>Programación y herramientas digitales.</p>
+
+    </div>
+
+    <div class="card">
+
+      <img src="que_es_la_quimica_6377_0_600.jpg" alt="Ciencias">
+
+      <h3>Ciencias</h3>
+
+      <p>Biología, química y física.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="galeria">
+
+  <h2 class="titulo">Galería</h2>
+
+  <div class="galeria">
+
+    <img src="profesor-ensenando-a-sus-alumnos-a-traves-de-una-tableta-en-un-pupitre-de-clase-MASF38325.jpg" alt="">
+    <img src="recurso345.jpeg" alt="">
+    <img src="hi.jpg" alt="">
+    <img src="trabajo enquipo 1.jpg" alt="">
+    <img src="trabajo en equipo2.jpg" alt="">
+    <img src="trabajo en equipo3.jpg" alt="">
+    <img src="trabajo en equipo4.jpg" alt="">
+    <img src="trabajo en equipo5.webp" alt="">
+    <img src="trabajo en equipo6.jpg" alt="">
+    <img src="trabajo en equipo7.jpg" alt="">
+
+  </div>
+
+</section>
+
+<section class="multimedia">
+
+  <div>
+
+    <iframe
+      width="100%"
+      height="315"
+      src="DA UN ULTIMO EMPUJON _ Motivación para ESTUDIAR y Exámenes ✏.mp4"
+      title="Video educativo"
+      allowfullscreen>
+    </iframe>
+
+  </div>
+
+  <div>
+
+    <audio controls>
+
+      <source src="3 Minute Timer with Relaxing Music and Alarm.mp3" type="audio/mpeg">
+
+    </audio>
+
+  </div>
+
+</section>
+
+<section id="contacto">
+
+  <h2 class="titulo">Contáctanos</h2>
+
+  <form 
+  action="https://formspree.io/f/xbdblkey"
+  method="post">
+
+      <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="correo">Correo</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" name="mensaje" required></textarea>
+
+  <input type="hidden" name="_subject" value="Nuevo mensaje desde EduFuturo">
+  
+    <button type="submit">Enviar</button>
+
+
+  </form>
+
+</section>
+
+</main>
+
+<footer>
+
+  <p>© 2026 EduFuturo | Portal Educativo</p>
+
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
